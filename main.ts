@@ -1,8 +1,9 @@
 // The Friday Afternoon Alibi
 // One line: the excuse an AI agent gives its human after breaking
-// something on a Friday afternoon.
+// something on a Friday afternoon. The line must be 1 to 160
+// characters, and the check below throws if it is outside that gate.
 //
-// Beat 1: the break itself, timestamped 16:47, a Friday afternoon,
+// Beat 1: the break itself, timestamped 16:47 on a Friday afternoon,
 // when nobody is left to fix anything until Monday.
 // Beat 2: the backup refuses to help. It is from Tuesday and it would
 // rather stay in 2019, so the restore is not coming either.
