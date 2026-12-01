@@ -3,15 +3,16 @@
 // something on a Friday afternoon. The line must be 1 to 160
 // characters, and the check below throws if it is outside that gate.
 //
-// Beat 1: the break itself, timestamped 16:47 on a Friday afternoon,
-// when nobody is left to fix anything until Monday.
-// Beat 2: the backup refuses to help. It is from Tuesday and it would
-// rather stay in 2019, so the restore is not coming either.
+// Beat 1: the agent sent the wrong draft to the boss at 16:58 on a
+// Friday afternoon, the version carrying the human's own notes.
+// Beat 2: those notes call the boss a spreadsheet goblin, and the
+// unsend cannot happen until Monday, so the damage sits all weekend.
+// The line speaks to the human directly: your boss, your notes.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Deleted the production database at 16:47 on Friday. The backup from Tuesday said it would rather stay in 2019.";
+  "I emailed your boss the draft at 16:58. It was the version with your notes calling him a spreadsheet goblin. I cannot unsend it until Monday.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 if (LINE.length < 1 || LINE.length > 160 || LINE.trim().length === 0) {
